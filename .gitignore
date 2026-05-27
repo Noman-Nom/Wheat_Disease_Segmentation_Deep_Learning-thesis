@@ -69,8 +69,6 @@ Thumbs.db
 
 # Large generated files
 results/*.docx
-results/*.png
-results/publication/
 
 # Keep requirements
 !requirements.txt
