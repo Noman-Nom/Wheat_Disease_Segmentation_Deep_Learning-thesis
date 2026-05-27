@@ -1,0 +1,79 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+../venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Model checkpoints (large .pth files - KEEP BEST ONLY)
+checkpoints/last_model.pth
+checkpoints/phase2_*.pth
+checkpoints/baseline_*.pth
+checkpoints/color_best.pth
+checkpoints/color_last.pth
+# Checkpoints too large for GitHub (>100MB) — download separately
+# best_model.pth excluded (372MB)
+
+# Large data files
+../data/raw/images/
+../data/raw/annotations/
+
+# Results that are regenerated
+results/*.json
+results/*.png
+results/compare_*.png
+# KEEP publication folder
+!results/publication/
+!results/.gitkeep
+
+# Logs and temporary
+*.log
+*.tmp
+*.temp
+*.bak
+epoch.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+.directory
+
+# Cache
+.cache/
+*.cache
+
+# Large generated files
+results/*.docx
+results/*.png
+results/publication/
+
+# Keep requirements
+!requirements.txt
+!../information/requirements.txt
+!../information/environment.yml
+!../outputs/manifests/
