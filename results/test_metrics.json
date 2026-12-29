@@ -1,0 +1,91 @@
+{
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "Background",
+      "iou": 0.9062,
+      "precision": 0.9615,
+      "recall": 0.9403,
+      "f1": 0.9508,
+      "support": 27517931
+    },
+    {
+      "class_id": 1,
+      "class_name": "Bacterial Leaf Streak",
+      "iou": 0.3321,
+      "precision": 0.4132,
+      "recall": 0.6286,
+      "f1": 0.4987,
+      "support": 351289
+    },
+    {
+      "class_id": 2,
+      "class_name": "Head Scab",
+      "iou": 0.5729,
+      "precision": 0.7307,
+      "recall": 0.7262,
+      "f1": 0.7284,
+      "support": 670284
+    },
+    {
+      "class_id": 3,
+      "class_name": "Leaf Rust",
+      "iou": 0.539,
+      "precision": 0.7948,
+      "recall": 0.6262,
+      "f1": 0.7005,
+      "support": 754194
+    },
+    {
+      "class_id": 4,
+      "class_name": "Loose Smut",
+      "iou": 0.7247,
+      "precision": 0.7905,
+      "recall": 0.8969,
+      "f1": 0.8404,
+      "support": 348222
+    },
+    {
+      "class_id": 5,
+      "class_name": "Powdery Mildew",
+      "iou": 0.5635,
+      "precision": 0.6693,
+      "recall": 0.781,
+      "f1": 0.7208,
+      "support": 1703656
+    },
+    {
+      "class_id": 6,
+      "class_name": "Septoria Blotch",
+      "iou": 0.5082,
+      "precision": 0.6881,
+      "recall": 0.6603,
+      "f1": 0.6739,
+      "support": 417782
+    },
+    {
+      "class_id": 7,
+      "class_name": "Stem Rust",
+      "iou": 0.3728,
+      "precision": 0.5093,
+      "recall": 0.5818,
+      "f1": 0.5431,
+      "support": 414482
+    },
+    {
+      "class_id": 8,
+      "class_name": "Stripe Rust",
+      "iou": 0.6217,
+      "precision": 0.6993,
+      "recall": 0.8485,
+      "f1": 0.7667,
+      "support": 999760
+    }
+  ],
+  "macro": {
+    "mean_iou": 0.5712,
+    "mean_precision": 0.6952,
+    "mean_recall": 0.7433,
+    "mean_f1": 0.7137
+  }
+}

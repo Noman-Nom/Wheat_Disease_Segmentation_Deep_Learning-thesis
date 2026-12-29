@@ -1,5 +1,5 @@
 # ── Deep Learning ─────────────────────────────────────────────────────────────
-# Install PyTorch separately FIRST using the command in README below.
+# Install PyTorch separately FIRST (see README.md).
 # (Torch is not listed here because the install URL depends on your GPU/CPU)
 segmentation-models-pytorch==0.3.3
 torchvision
