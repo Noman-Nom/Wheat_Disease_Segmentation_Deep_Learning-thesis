@@ -1,6 +1,6 @@
 # Wheat Disease Segmentation with Deep Learning
 
-Pixel-level segmentation of **eight wheat diseases** in real-world photographs, using a U-Net with an ImageNet-pretrained ResNet50 encoder. Built in PyTorch as a master's thesis project and trained on a single 4 GB laptop GPU.
+Pixel-level segmentation of **eight wheat diseases** in real-world photographs, using a U-Net with an ImageNet-pretrained ResNet50 encoder. Built in PyTorch and trained on a single 4 GB laptop GPU.
 
 ![Predicted disease regions, one example per class](docs/images/disease_overlays.jpg)
 
@@ -111,3 +111,7 @@ docs/images/      images used in this README
 - Stem rust and bacterial leaf streak are weakest, and are among the classes with the fewest training images.
 - Two experiments did not beat the final model on validation IoU (0.549): fine-tuning with copy-paste augmentation (0.473) and adding HSV and LAB colour channels (0.398, 30 epochs).
 - The model covers wheat only. Splits for the other species are prepared, but no models have been trained on them.
+
+## Author
+
+**Muhammad Noman** · [GitHub](https://github.com/Noman-Nom)
